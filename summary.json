@@ -1,0 +1,35 @@
+{
+  "registration_rows": 3611,
+  "registered_units": 328273,
+  "current_clean_rows": 7162,
+  "historical_rows": 11760,
+  "historical_unique": 3513,
+  "historical_overlap": 11604,
+  "latest_buildings": 3612,
+  "matched": 3598,
+  "train": 1706,
+  "test": 1821,
+  "test_positive": 126,
+  "train_positive": 111,
+  "metrics": [
+    {
+      "model": "Prior score ranking",
+      "auc": 0.805260570304818,
+      "average_precision": 0.20983114940700182,
+      "precision_top20": 0.1978021978021978,
+      "recall_top20": 0.5714285714285714,
+      "review_count": 364
+    },
+    {
+      "model": "Random forest",
+      "auc": 0.7608371962354262,
+      "average_precision": 0.19485468780940962,
+      "precision_top20": 0.18406593406593408,
+      "recall_top20": 0.5317460317460317,
+      "review_count": 364
+    }
+  ],
+  "private_units": 260335,
+  "test_brier": 0.0605841377533195,
+  "test_gap_median": 754.0
+}
