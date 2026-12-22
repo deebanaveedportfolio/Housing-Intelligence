@@ -4,7 +4,9 @@ Portfolio intelligence for multifamily housing operators.
 
 An independent product incubation case developed for EliseAI's New Verticals team, exploring how public-record intelligence can complement existing property management and maintenance workflows.
 
-Explore the Live Product ↗
+## Live Product Demo
+
+[Launch Housing Intelligence](https://housingintelligence.vercel.app/)
 
 ## Product Overview
 
@@ -79,8 +81,8 @@ Production investment would be contingent on validated customer demand, measurab
 
 ## Data Sources
 
-- City of Toronto — Apartment Building Registration
-- City of Toronto — Apartment Building Evaluation
+- [Apartment Building Registration](https://open.toronto.ca/dataset/apartment-building-registration/)
+- [Apartment Building Evaluation](https://open.toronto.ca/dataset/apartment-building-evaluation/)
 
 ## Project Scope
 
